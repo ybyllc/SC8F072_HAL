@@ -53,3 +53,6 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# IDE默认输出文件夹
+output/
